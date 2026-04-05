@@ -63,7 +63,7 @@ export default function Dashboard() {
         >
           <div>
             <h3 style={{ color: "#f6f7f8" }}>Total Income</h3>
-            <h2 style={{ color: "#f6f7f8" }}>+₹{income.toLocaleString()}</h2>
+            <h2 style={{ color: "var(--success)" }}>+₹{income.toLocaleString()}</h2>
           </div>
           <TrendingUp size={32} color="var(--primary)" />
         </motion.div>
@@ -79,7 +79,7 @@ export default function Dashboard() {
         >
           <div>
             <h3 style={{ color: "#f6f7f8" }}>Total Expenses</h3>
-            <h2 style={{ color: "#f6f7f8" }}>-₹{expense.toLocaleString()}</h2>
+            <h2 style={{ color: "var(--danger)" }}>-₹{expense.toLocaleString()}</h2>
           </div>
           <TrendingDown size={32} color="var(--primary)" />
         </motion.div>
